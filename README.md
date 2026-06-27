@@ -26,10 +26,10 @@ Over the past 20+ years I've founded startups, architected SaaS platforms, built
 
 ## Notable Projects
 
-• Terratory
+• [Terratory](https://terratory.co)
 Industry-first seasonal scheduling platform for field service businesses.
 
-• Earnnest
+• [Earnnest](https://earnnest.com)
 First digital payment platform for the real estate industry.
 
 • Tradecraft AI
