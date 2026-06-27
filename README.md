@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi, I'm Andrew 👋
 
-<!--
-**FilmKnurd/FilmKnurd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Technical Founder • Fractional CTO • AI Systems Architect
 
-Here are some ideas to get you started:
+I build software companies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Over the past 20+ years I've founded startups, architected SaaS platforms, built fintech products, and recently focused on AI-native applications and agentic systems.
+
+## Currently
+
+🚀 Co-Founder & CTO @ Terratory
+🤖 Technical Advisor @ Tradecraft AI
+🧠 Building AI-powered SaaS products
+🌎 Interested in Elixir, AI, distributed systems, product architecture
+
+## Areas of Expertise
+
+- AI & Agentic Systems
+- Software Architecture
+- Elixir / Phoenix
+- React Native
+- SaaS
+- Fintech
+- Distributed Systems
+- Product Strategy
+
+## Notable Projects
+
+• Terratory
+Industry-first seasonal scheduling platform for field service businesses.
+
+• Earnnest
+First digital payment platform for the real estate industry.
+
+• Tradecraft AI
+AI-assisted insurance workflow platform.
+
+## Let's Connect
+
+[LinkedIn](https://www.linkedin.com/in/andrewelster/)
+[Website](https://andrewelster.com)
